@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #171616;
+  padding: 20px;
+}
+
+.tile-container {
+  align-items: center;
+  bottom: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 100;
+  gap: 20px;
+}
+
+.tile-Music,
+.tile-Sports,
+.tile-Comedy {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  border-radius: 20px;      /* Rounded corners */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.tile-Music {
+  background: linear-gradient(to bottom, #3CF527, #FCFFF0);
+  
+}
+
+.tile-Sports{
+  background: linear-gradient(to bottom, #168EF7, #F7FBFF);
+}
+
+.tile-Comedy{
+ 
+    background: linear-gradient(to bottom, #FFD93D, #F7FBFF);
+}
+
+.tile-Music:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.tile-Sports:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.tile-Comedy:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
